@@ -54,14 +54,17 @@ Auto.js 的自动操作主要基于控件与坐标
 ### 准备工作
 ---
 #### 系统要求
-
+* Android 版本: 7.0+
+* Root 权限: 不必要
 #### 安装过程
+* Auto.js 安装
+  * 选择合适的 Auto.js 版本 (详见 [README.md](https://github.com/SuperMonster003/Auto.js_Projects/tree/Ant_Forest#autojs%E5%8F%AF%E7%94%A8%E7%89%88%E6%9C%AC) 文件)
 ---
 ### 使用项目
 ---
-  * 一
-  * 二
-  * 三
+* 一
+* 二
+* 三
 ---
 ###  其他
 ---
@@ -78,3 +81,4 @@ Auto.js 的自动操作主要基于控件与坐标
 * [e1399579](https://github.com/e1399579)
 * [Nick-Hopps](https://github.com/Nick-Hopps)
 * [TonyJiangWJ](https://github.com/TonyJiangWJ)
+---
