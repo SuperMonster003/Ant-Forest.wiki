@@ -10,9 +10,10 @@
   - [Auto.js 准备](#autojs-准备)
     - [软件安装](#软件安装)
     - [开启无障碍服务](#开启无障碍服务)
-    - [获取工作目录](#获取工作目录)
+    - [了解工作目录](#了解工作目录)
   - [项目准备](#项目准备)
-    - [下载项目包](#下载项目包)
+    - [下载项目](#下载项目)
+    - [直接部署项目](#直接部署项目)
     - [解压项目](#解压项目)
     - [项目目录迁移](#项目目录迁移)
     - [检查项目目录](#检查项目目录)
@@ -40,7 +41,7 @@
 
 ### 功能介绍
 
-收取自己/好友能量 帮收好友能量  
+收取自己能量 收取好友能量
 自动解锁 定时任务 黑名单机制  
 循环监测 任务排队 事件监测   
 项目管理 账户功能 统计功能  
@@ -82,56 +83,55 @@ Auto.js 的自动操作主要基于控件与坐标
 
 ##### 软件安装
 
-- 免费版本 [4.1.1 Alpha2](https://github.com/SuperMonster002/Hello_Sockpuppet/raw/master/%5Bauto.js%5D%5B4.1.1_alpha2%5D%5Barm-v7%5D(b69a4e23).apk?raw=true)
-- 其他版本详见 [README.md](https://github.com/SuperMonster003/Auto.js_Projects/tree/Ant_Forest#autojs%E5%8F%AF%E7%94%A8%E7%89%88%E6%9C%AC)
+- 免费版本 [4.1.1 Alpha2](https://github.com/SuperMonster002/Hello-Sockpuppet/raw/master/%5Bauto.js%5D%5B4.1.1_alpha2%5D%5Barm-v7%5D(b69a4e23).apk?raw=true)
+- 其他版本详见 [README.md](https://github.com/SuperMonster003/Ant-Forest#autojs%E5%8F%AF%E7%94%A8%E7%89%88%E6%9C%AC)
 
 ##### 开启无障碍服务
 
 - 开关位于软件主页左侧抽屉
 
-##### 获取工作目录
+##### 了解工作目录
 
-1. 主页右下点击 "加号" 悬浮球
-2. 点击 "文件"
-3. 输入 "test" (作为测试文件)
-4. 直接退出代码编辑页面
-5. 打开文件管理器  
-  \- ES File Explorer  
-  \- FX  
-  \- MT Manager  
-  \- 其他...  
-6. 定位到以下任一目录 (作为工作目录)  
+- Auto.js 软件运行后显示的目录即为工作目录
+- 在工作目录下的项目或脚本才会显示在 Auto.js 软件中
+- 工作目录通常包含以下几种可能  
   \- /内部存储/脚本/  
   \- /emulated/storage/0/脚本/  
   \- /internal storage/Scripts/  
-  \- /emulated/storage/0/Scripts/  
-7. 工作目录下应存在步骤 3 建立的测试文件
+  \- /emulated/storage/0/Scripts/
   
 ### 项目准备
 
-##### 下载项目包
+##### 下载项目
 
-- [最新版本](https://github.com/SuperMonster003/Auto.js_Projects/archive/Ant_Forest.zip) (推荐)
-- [所有版本](https://github.com/SuperMonster003/Auto.js_Projects/releases)
+- [项目部署工具](https://raw.githubusercontent.com/SuperMonster003/Ant-Forest/master/tools/ant-forest-deployment-tool.min.js) (推荐)
+- [最新版本数据包](https://github.com/SuperMonster003/Ant-Forest/archive/master.zip)
+- [所有版本数据包](https://github.com/SuperMonster003/Ant-Forest/releases)
+
+##### 直接部署项目
+
+- 注: 此步骤仅针对项目部署工具 (不适用于项目数据包)
+- 使用 `Auto.js` 直接运行或导入后运行项目部署工具即可
   
 ##### 解压项目
 
+- 注: 此步骤仅针对项目数据包 (不适用于项目部署工具)
 - 使用文件管理器解压 "zip" 格式的项目包
-- 得到 "Auto.js_Projects-Ant_Forest" 文件夹 (作为项目目录)
-- 项目目录可更改目录名 (如 Ant_Forest)
-- 项目目录内应包含 "Modules" 等文件夹
+- 得到 "Ant-Forest-master" 文件夹 (作为项目目录)
+- 项目目录可更改目录名 (如 Ant-Forest-003)
+- 项目目录内应包含 "modules" 等文件夹
 - 项目目录内应包含 "js" 格式的文件
   
 ##### 项目目录迁移
 
+- 注: 此步骤仅针对项目数据包 (不适用于项目部署工具)
 - 使用文件管理器将项目目录移动到工作目录
-- 不要使用 Auto.js 的导入功能
+- 此步骤不可使用 Auto.js 的导入功能替代
   
 ##### 检查项目目录
 
-- Auto.js 主页应出现项目目录 (如 Ant_Forest)
+- Auto.js 主页应出现项目目录 (如 Ant-Forest-003)
 - 可能需要下拉刷新或重启 Auto.js 后才会出现项目目录
-- 检查成功后可删除测试文件 (如 test.js)
   
 ### Auto.js 注意事项
 
@@ -143,7 +143,8 @@ Auto.js 的自动操作主要基于控件与坐标
 
 ##### 运行脚本文件
 
-- 可执行的脚本文件右侧会出现 "三角形" 标记 (即运行按钮)
+- 点击项目目录顶部的项目运行按钮 (三角形标记)
+- 或点击可执行的脚本文件右侧运行按钮 (三角形标记)
 - 点击运行按钮时可能因点击位置不准确而进入脚本编辑页面
 - 大于 400KB 的脚本文件在编辑时可能导致 Auto.js 崩溃
 
@@ -167,14 +168,14 @@ Auto.js 的自动操作主要基于控件与坐标
 
 ### 项目启动器
 
-- 项目目录 -> Ant_Forest_Launcher.js
+- 项目目录 -> ant-forest-launcher.js
 
   - 首次运行会出现 "参数调整提示" 对话框
   - 推荐使用桌面快捷方式运行此脚本
   
 ### 项目配置工具
 
-- 项目目录 -> Ant_Forest_Settings.js
+- 项目目录 -> ant-forest-settings.js
 
   - 此脚本用于配置项目参数
   - 运行后在页面全部加载完成前可能出现卡顿及响应延迟
@@ -183,20 +184,24 @@ Auto.js 的自动操作主要基于控件与坐标
   
 ### 其他辅助工具
 
-- 项目目录 -> Tools 文件夹 -> "js" 格式的工具脚本
+- 项目目录 -> tools 文件夹 -> "js" 格式的工具脚本
 
-- Auto.js_Write_Settings_Permission_Helper.js
+- ant-forest-deployment-tool.js
+  - 项目部署工具
+- ant-forest-deployment-tool.min.js
+  - 项目部署工具的压缩版本
+- auto.js-write-settings-permission-helper.js
   - 辅助跳转到 Auto.js 的 "修改系统设置" 权限页面
-- Energy_Balls_Recognition.js
+- energy-balls-recognition.js
   - 能量球识别测试工具
-- Floaty_Rectangle_Region.js
+- floaty-rectangle-region.js
   - 能量球识别范围参数配置工具
   - 首次使用点击蓝色 "帮助" 按钮获取使用方法
-- Inspect_Lock_Screen_Layout.js
+- inspect-lock-screen-layout.js
   - 解锁布局抓取工具
-- Inspect_Specified_Screen_Layout.js
+- inspect-specified-screen-layout.js
   - 页面布局捕获工具
-- Unlock_Config_Tool.js
+- unlock-config-tool.js
   - 解锁功能配置工具
   - 所有参数与项目配置工具的 "自动解锁" 功能同步
 
