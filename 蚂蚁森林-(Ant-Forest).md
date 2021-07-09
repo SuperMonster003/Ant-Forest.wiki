@@ -41,9 +41,9 @@
 
 ### 功能介绍
 
-收取自己能量 收取好友能量
+收取自己能量 收取好友能量  
 自动解锁 定时任务 黑名单机制  
-循环监测 任务排队 事件监测   
+循环监测 任务排队 事件监测  
 项目管理 账户功能 统计功能  
 图形化配置工具等  
 
@@ -52,7 +52,7 @@
 使用 Auto.js 软件运行 JavaScript 语言代码  
 通过 Auto.js 封装模块及安卓 API 调用  
 实现蚂蚁森林的一系列自动化智能操作  
-如自动点击/滑动/页面跳转等
+如自动点击 / 滑动 / 页面跳转等
 
 ### 工作原理
 
@@ -104,13 +104,14 @@ Auto.js 的自动操作主要基于控件与坐标
 
 ##### 下载项目
 
-- [项目部署工具](https://raw.githubusercontent.com/SuperMonster003/Ant-Forest/master/tools/ant-forest-deployment-tool.min.js) (推荐)
-- [最新版本数据包](https://github.com/SuperMonster003/Ant-Forest/archive/master.zip)
-- [所有版本数据包](https://github.com/SuperMonster003/Ant-Forest/releases)
+- [项目部署工具](https://raw.githubusercontent.com/SuperMonster003/Ant-Forest/master/tools/ant-forest-deployment-tool.min.js) (*.js) (推荐)
+- [最新版本数据包](https://github.com/SuperMonster003/Ant-Forest/archive/master.zip) (*.zip)
+- [所有版本数据包](https://github.com/SuperMonster003/Ant-Forest/releases) (*.zip)
 
 ##### 直接部署项目
 
 - 注: 此步骤仅针对项目部署工具 (不适用于项目数据包)
+- 注: 浏览器可能会直接浏览文件内容 需另存为或下载得到js格式文件
 - 使用 `Auto.js` 直接运行或导入后运行项目部署工具即可
   
 ##### 解压项目
@@ -192,16 +193,16 @@ Auto.js 的自动操作主要基于控件与坐标
   - 项目部署工具的压缩版本
 - auto.js-write-settings-permission-helper.js
   - 辅助跳转到 Auto.js 的 "修改系统设置" 权限页面
-- energy-balls-recognition.js
+- energy-balls-recognition-inspector.js
   - 能量球识别测试工具
-- floaty-rectangle-region.js
+- energy-balls-recognition-region-config.js
   - 能量球识别范围参数配置工具
   - 首次使用点击蓝色 "帮助" 按钮获取使用方法
 - inspect-lock-screen-layout.js
   - 解锁布局抓取工具
 - inspect-specified-screen-layout.js
   - 页面布局捕获工具
-- unlock-config-tool.js
+- unlock-config-tool.js (已临时移除)
   - 解锁功能配置工具
   - 所有参数与项目配置工具的 "自动解锁" 功能同步
 
